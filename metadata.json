@@ -1,0 +1,6 @@
+{
+  "name": "Calming Brainwave & Neuro-resonance Synthesizer",
+  "description": "A high-fidelity scientific brainwave entrainment dashboard. Features pure binaural beats, Solfeggio frequencies, procedural ocean/rain synthesizers, generative melodic compositions, breathing guides, and custom mix presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
